@@ -1,0 +1,14 @@
+{
+  "modifier": "hitech",
+  "text": [{
+    "text": "Le dernier cri de la technologie de ciseau futuriste, signé iChisel"
+  }],
+  "effects": [
+    "À appliquer sur les ciseaux",
+    "Interface futuriste",
+    "Peut être combiné avec Largeur++ et Hauteur++ pour plus de modes de taille"
+  ],
+  "demoTool": [
+    "tcomplement:chisel"
+  ]
+}

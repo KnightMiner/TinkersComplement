@@ -1,0 +1,11 @@
+{
+  "title": "Le haut fourneau",
+  "image": {
+    "file": "tcomplement:textures/gui/book/high_oven.png"
+  },
+  "text": [
+    {
+      "text": "Le haut fourneau fait fondre les matières premières en liquides et permet de pratiquer la science occulte pour fabriquer de l'acier. Il ne fonctionne qu'avec des combustibles purs, comme le charbon de bois."
+    }
+  ]
+}

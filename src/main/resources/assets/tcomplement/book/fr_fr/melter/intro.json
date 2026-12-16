@@ -1,0 +1,11 @@
+{
+  "title": "Fondoirs",
+  "image": {
+    "file": "tcomplement:textures/gui/book/melter.png"
+  },
+  "text": [
+    {
+      "text": "Le fondoir est une version réduite de la fonderie : il ne peut fondre qu'un seul liquide à la fois et ne peut pas créer d'alliages."
+    }
+  ]
+}
