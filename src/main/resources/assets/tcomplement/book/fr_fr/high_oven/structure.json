@@ -1,0 +1,12 @@
+{
+  "title":"",
+  "text": [
+    {
+      "text": "Le haut fourneau fait exactement 3x3, sur une hauteur d'au moins 3. Plus il est haut, plus sa capacité (objets et liquide) et sa température maximale augmentent. Il lui faut un sol, un plafond et un cadre."
+    },
+    {
+      "text": "Construisez-le avec des blocs carbonisés, goulottes, gaines et drains. Des robinets sur les drains versent les liquides dans les tables et bassins de fonte (les tuyaux d'autres mods marchent aussi). Entonnoirs et tuyaux insèrent les objets à fondre par les goulottes, et les oxydants, réducteurs, purifiants et combustibles par les gaines.",
+      "paragraph": true
+    }
+  ]
+}

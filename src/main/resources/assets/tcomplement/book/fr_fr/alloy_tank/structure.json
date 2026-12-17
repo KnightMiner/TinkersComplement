@@ -1,0 +1,12 @@
+{
+  "title":"",
+  "text": [
+    {
+      "text": "La cuve d'alliage doit être placée au-dessus d'un réchaud ou d'un réservoir pour recevoir du combustible. Des réservoirs calcinés et des fondoirs peuvent être placés sur le dessus ou sur n'importe quel côté comme entrées de l'alliage, et des robinets reliés à la cuve servent de sorties."
+    },
+    {
+      "text": "Pour créer des alliages, le réchaud doit contenir du combustible. De plus, alimenter la cuve d'alliage en redstone l'empêche de créer des alliages.",
+      "paragraph": true
+    }
+  ]
+}

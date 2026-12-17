@@ -1,0 +1,11 @@
+{
+  "title": "Cuve d'alliage",
+  "image": {
+    "file": "tcomplement:textures/gui/book/alloy_tank.png"
+  },
+  "text": [
+    {
+      "text": "La cuve d'alliage puise les liquides des réservoirs et des fondoirs adjacents pour créer des alliages."
+    }
+  ]
+}

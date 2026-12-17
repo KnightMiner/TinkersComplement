@@ -1,0 +1,216 @@
+################
+#    Common    #
+################
+
+itemGroup.TCompGeneral=Tinkers' Complement : Général
+
+item.tcomplement.materials.stone_bucket.name=Seau en pierre
+item.tcomplement.materials.stone_bucket.tooltip=Ne fonctionne pas comme un seau, mais sert à en fabriquer un par moulage
+
+item.tcomplement.cast.bucket.name=Moule à seau
+item.tcomplement.cast_clay.bucket.name=Moule en argile à seau
+
+item.tcomplement.edibles.milk_chocolate_ingot.name=Lingot de chocolat au lait
+item.tcomplement.edibles.milk_chocolate_nugget.name=Pépite de chocolat au lait
+item.tcomplement.edibles.dark_chocolate_ingot.name=Lingot de chocolat noir
+item.tcomplement.edibles.dark_chocolate_nugget.name=Pépite de chocolat noir
+item.tcomplement.edibles.cocoa_butter.name=Beurre de cacao
+
+fluid.tcomplement.chocolate_liquor=Liqueur de chocolat
+fluid.tcomplement.milk_chocolate=Chocolat au lait fondu
+fluid.tcomplement.dark_chocolate=Chocolat noir fondu
+
+
+################
+#    Melter    #
+################
+
+tile.tcomplement.melter.melter.name=Fondoir
+tile.tcomplement.melter.melter.tooltip=Version réduite de la fonderie.\nÀ placer au-dessus d'un réchaud ou d'un réservoir calciné pour l'alimenter en combustible.
+tile.tcomplement.melter.heater.name=Réchaud calciné
+tile.tcomplement.melter.heater.tooltip=Alimente le fondoir et la cuve d'alliage avec des combustibles solides.
+tile.tcomplement.alloy_tank.name=Cuve d'alliage
+tile.tcomplement.alloy_tank.tooltip=Crée des alliages à partir des liquides des réservoirs calcinés et des fondoirs adjacents.\nÀ placer au-dessus d'un réchaud ou d'un réservoir calciné pour l'alimenter en combustible.
+
+gui.tcomplement.melter.name=Fondoir
+gui.tcomplement.melter.progress.no_space=Pas assez de place libre dans le fondoir
+gui.tcomplement.melter.progress.wrong_fluid=Le liquide obtenu est différent de celui présent dans le fondoir
+gui.tcomplement.melter.solid_fuel=Réchaud
+gui.tcomplement.melter.solid_fuel.amount=%s secondes
+
+gui.tcomplement.heater.name=Réchaud
+
+gui.jei.melter.title=Fondoir
+
+
+################
+#    Armor     #
+################
+
+item.tcomplement.manyullyn_helmet.name=Casque en manyullyn
+item.tcomplement.manyullyn_chestplate.name=Plastron en manyullyn
+item.tcomplement.manyullyn_leggings.name=Jambières en manyullyn
+item.tcomplement.manyullyn_boots.name=Bottes en manyullyn
+
+item.tcomplement.knightslime_helmet.name=Casque en knightslime
+item.tcomplement.knightslime_chestplate.name=Plastron en knightslime
+item.tcomplement.knightslime_leggings.name=Jambières en knightslime
+item.tcomplement.knightslime_boots.name=Bottes en knightslime
+
+item.tcomplement.steel_helmet.name=Casque en acier
+item.tcomplement.steel_chestplate.name=Plastron en acier
+item.tcomplement.steel_leggings.name=Jambières en acier
+item.tcomplement.steel_boots.name=Bottes en acier
+
+
+################
+#  Steelworks  #
+################
+
+item.tcomplement.materials.steel_ingot.name=Lingot d'acier
+item.tcomplement.materials.steel_nugget.name=Pépite d'acier
+
+tile.tcomplement.storage.charcoal.name=Bloc de charbon de bois
+tile.tcomplement.storage.steel.name=Bloc d'acier
+
+fluid.tcomplement.steam=Vapeur
+
+# High Oven Blocks
+tile.tcomplement.high_oven_controller.name=Contrôleur du haut fourneau
+tile.tcomplement.high_oven_io.drain.name=Drain carbonisé
+tile.tcomplement.high_oven_io.drain.tooltip=Entrée et sortie de liquides du haut fourneau
+tile.tcomplement.high_oven_io.chute.name=Goulotte carbonisée
+tile.tcomplement.high_oven_io.chute.tooltip=Entrée des objets à faire fondre dans le haut fourneau
+tile.tcomplement.high_oven_io.duct.name=Gaine carbonisée
+tile.tcomplement.high_oven_io.duct.tooltip=Entrée des oxydants, réducteurs, purifiants et combustibles du haut fourneau
+tile.tcomplement.scorched_casting.table.name=Table de fonte carbonisée
+tile.tcomplement.scorched_casting.basin.name=Bassin de fonte carbonisé
+tile.tcomplement.scorched_casting.tooltip=Réceptacle permettant de donner forme aux métaux fondus dans un haut fourneau
+tile.tcomplement.scorched_faucet.name=Robinet carbonisé
+tile.tcomplement.scorched_faucet.tooltip=Vide les liquides des hauts fourneaux et d'autres blocs.
+tile.tcomplement.scorched_channel.name=Conduit de moulage carbonisé
+tile.tcomplement.scorched_channel.tooltip=Rempli grâce à des robinets pour déplacer des liquides pour les mouler.
+
+# Scorched
+item.tcomplement.materials.scorched_brick.name=Brique carbonisée
+tile.tcomplement.scorched_block.stone.name=Roche carbonisée
+tile.tcomplement.scorched_block.cobble.name=Pierre carbonisée
+tile.tcomplement.scorched_block.paver.name=Pavés carbonisés
+tile.tcomplement.scorched_block.brick.name=Briques carbonisées
+tile.tcomplement.scorched_block.brick_cracked.name=Briques carbonisées craquelées
+tile.tcomplement.scorched_block.brick_fancy.name=Briques carbonisées de qualité supérieure
+tile.tcomplement.scorched_block.brick_square.name=Briques carbonisées à motifs carrés
+tile.tcomplement.scorched_block.brick_triangle.name=Briques carbonisées à motifs triangulaires
+tile.tcomplement.scorched_block.brick_small.name=Petites briques carbonisées
+tile.tcomplement.scorched_block.road.name=Pavés de rue carbonisés
+tile.tcomplement.scorched_block.tile.name=Carreaux carbonisés
+tile.tcomplement.scorched_block.creeper.name=Briques carbonisées à motifs de visage de Creeper
+tile.tcomplement.scorched_block.tooltip=Élément du haut fourneau. Utilisable pour la décoration.
+
+# Scorched Slabs
+tile.tcomplement.scorched_slab.stone.name=Dalle en roche carbonisée
+tile.tcomplement.scorched_slab.cobble.name=Dalle en pierre carbonisée
+tile.tcomplement.scorched_slab.paver.name=Dalle en pavés carbonisés
+tile.tcomplement.scorched_slab.brick.name=Dalle en briques carbonisées
+tile.tcomplement.scorched_slab.brick_cracked.name=Dalle en briques carbonisées craquelées
+tile.tcomplement.scorched_slab.brick_fancy.name=Dalle en briques carbonisées de qualité supérieure
+tile.tcomplement.scorched_slab.brick_square.name=Dalle en briques carbonisées à motifs carrés
+tile.tcomplement.scorched_slab.road.name=Dalle de rue carbonisée
+tile.tcomplement.scorched_slab2.creeper.name=Dalle en briques carbonisées à motifs de visage de Creeper
+tile.tcomplement.scorched_slab2.brick_triangle.name=Dalle en briques carbonisées à motifs triangulaires
+tile.tcomplement.scorched_slab2.brick_small.name=Dalle en petites briques carbonisées
+tile.tcomplement.scorched_slab2.tile.name=Dalle à carreaux carbonisés
+
+# Scorched Stairs
+tile.tcomplement.scorched_stairs_stone.name=Escaliers en roche carbonisée
+tile.tcomplement.scorched_stairs_cobble.name=Escaliers en pierre carbonisée
+tile.tcomplement.scorched_stairs_paver.name=Escaliers en pavés carbonisés
+tile.tcomplement.scorched_stairs_brick.name=Escaliers en briques carbonisées
+tile.tcomplement.scorched_stairs_brick_cracked.name=Escaliers en briques carbonisées craquelées
+tile.tcomplement.scorched_stairs_brick_fancy.name=Escaliers en briques carbonisées de qualité supérieure
+tile.tcomplement.scorched_stairs_brick_square.name=Escaliers en briques carbonisées à motifs carrés
+tile.tcomplement.scorched_stairs_brick_triangle.name=Escaliers en briques carbonisées à motifs triangulaires
+tile.tcomplement.scorched_stairs_brick_small.name=Escaliers en petites briques carbonisées
+tile.tcomplement.scorched_stairs_road.name=Escaliers en pavés de rue carbonisés
+tile.tcomplement.scorched_stairs_tile.name=Escaliers en carreaux carbonisés
+tile.tcomplement.scorched_stairs_creeper.name=Escaliers en briques carbonisées à motifs de visage de Creeper
+
+# GUI
+gui.tcomplement.high_oven.name=Haut fourneau
+gui.tcomplement.high_oven.progress.no_space=Pas assez de place libre dans le haut fourneau
+gui.tcomplement.high_oven.progress.wrong_fluid=Le liquide obtenu est différent de celui présent dans le haut fourneau
+
+gui.jei.high_oven.melting.title=Fusion au haut fourneau
+gui.jei.high_oven.mix.title=Mélange au haut fourneau
+gui.jei.high_oven.mix.consume=%s%% de chance d'être consommé
+gui.jei.high_oven.mix.represenative=Accepte : fond en %s
+gui.jei.high_oven.heat.title=Chauffe du haut fourneau
+gui.jei.high_oven.heat.rate=%s mb/s
+gui.jei.high_oven.fuel.title=Combustible du haut fourneau
+gui.jei.high_oven.fuel.rate=+%s°c/s
+gui.jei.high_oven.fuel.time=Durée de combustion : %ss
+
+
+################
+#    Tools     #
+################
+
+itemGroup.TCompTools=Tinkers' Complement : Outils
+
+item.tcomplement.sledge_head.name=Tête de masse
+item.tcomplement.sledge_hammer.name=Masse
+item.tcomplement.sledge_hammer.desc=Écrasez les blocs en morceaux plus petits, puis écrasez-les encore.
+
+item.tcomplement.chisel.name=Ciseau
+item.tcomplement.chisel.desc=Taille des blocs pour en faire d'autres, dans le monde et en main.\nAjoutez des extenseurs pour tailler de plus grandes zones.
+item.tcomplement.chisel_head.name=Tête de ciseau
+
+item.tcomplement.materials.imodifier.name=iModifier
+item.tcomplement.materials.imodifier.tooltip=Modificateur d'interface futuriste pour le ciseau
+
+modifier.hitech.name=iModifier
+modifier.hitech.desc=§oFuturiste§r\nAméliore l'interface du ciseau. Offre aussi des modes de taille supplémentaires lorsqu'il est utilisé avec des extenseurs.
+gui.tcomplement.error.has_chisel_target=Il faut retirer la pile cible du ciseau avant d'ajouter l'iModifier
+
+
+################
+#   Ceramics   #
+################
+
+tile.tcomplement.porcelain_casting.basin.name=Bassin de fonte en porcelaine
+tile.tcomplement.porcelain_casting.table.name=Table de fonte en porcelaine
+tile.tcomplement.porcelain_casting.tooltip=Réceptacle permettant de donner forme aux métaux fondus dans un fondoir
+
+tile.tcomplement.porcelain_melter.melter.name=Fondoir en porcelaine
+tile.tcomplement.porcelain_melter.melter.tooltip=Version réduite de la fonderie.\nÀ placer au-dessus d'un réchaud ou d'un réservoir en porcelaine pour l'alimenter en combustible.
+tile.tcomplement.porcelain_melter.heater.name=Réchaud en porcelaine
+tile.tcomplement.porcelain_melter.heater.tooltip=tile.tcomplement.melter.heater.tooltip
+tile.tcomplement.porcelain_alloy_tank.name=Cuve d'alliage en porcelaine
+tile.tcomplement.porcelain_alloy_tank.tooltip=Crée des alliages à partir des liquides des réservoirs en porcelaine et des fondoirs adjacents.\nÀ placer au-dessus d'un réchaud ou d'un réservoir en porcelaine pour l'alimenter en combustible.
+
+tile.tcomplement.porcelain_tank.tank.name=Réservoir en porcelaine
+tile.tcomplement.porcelain_tank.gauge.name=Jauge en porcelaine
+tile.tcomplement.porcelain_tank.window.name=Fenêtre en porcelaine
+tile.tcomplement.porcelain_tank.tooltip=Cœur du fondoir.\nRetient les liquides même s'il est cassé.
+
+
+################
+#    Config    #
+################
+
+tcomplement.config.general=Général
+tcomplement.config.general.bucketCast=Moule à seau
+tcomplement.config.oreToIngotRatio=Rapport minerai/lingot
+
+tcomplement.config.melter=Fondoir
+tcomplement.config.melter.blacklistStone=Liste noire de la roche
+tcomplement.config.melter.heaterTemp=Température du réchaud
+
+tcomplement.config.highOven=Haut fourneau
+tcomplement.config.highOven.steamRate=Taux de vapeur
+tcomplement.config.highOven.steamFuel=Combustible de la vapeur
+
+tcomplement.config.jei=Intégration de JEI
+tcomplement.config.jei.separateMelterTab=Onglet distinct pour le fondoir
+tcomplement.config.jei.separateHighOvenTab=Onglet distinct pour le haut fourneau
+tcomplement.config.jei.showHighOvenFuel=Afficher les combustibles du haut fourneau
